@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inner Bloom — Grow Gently, Heal Slowly, Bloom Fully</title>
+  <meta name="description" content="Inner Bloom is a minimalist emotional wellness podcast helping you grow without pressure. Self-compassion, mindfulness, and gentle self-improvement.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="design-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar__logo">Inner Bloom</a>
+      <ul class="navbar__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#benefits">How We Help</a></li>
+        <li><a href="#episodes">Episodes</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#journal">Journal</a></li>
+      </ul>
+      <a href="#newsletter" class="btn btn--primary navbar__cta desktop-only">Join Newsletter</a>
+      <button class="navbar__hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-menu__link">About</a>
+    <a href="#benefits" class="mobile-menu__link">How We Help</a>
+    <a href="#episodes" class="mobile-menu__link">Episodes</a>
+    <a href="#testimonials" class="mobile-menu__link">Stories</a>
+    <a href="#journal" class="mobile-menu__link">Journal</a>
+    <a href="#newsletter" class="btn btn--primary">Join Newsletter</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero__content reveal">
+        <p class="hero__label">A podcast for gentle growth</p>
+        <h1 class="hero__title">Grow gently,<br>heal slowly,<br>bloom fully.</h1>
+        <p class="hero__description">
+          Inner Bloom is a space for people who want to grow without the pressure.
+          Through honest conversations about self-compassion, emotional healing,
+          and mindful living, we explore what it means to become yourself — slowly, kindly, and fully.
+        </p>
+        <div class="hero__actions">
+          <a href="#episodes" class="btn btn--primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Start Listening
+          </a>
+          <a href="#newsletter" class="btn btn--secondary">Join Newsletter</a>
+        </div>
+      </div>
+      <div class="hero__image reveal">
+        <img src="images/hero.png" alt="A person sitting peacefully in sunlit room with plants" width="600" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PLATFORM / TRUST ==================== -->
+  <section class="platform" id="platform">
+    <div class="container reveal">
+      <p class="platform__label">Listen on your favorite platform</p>
+      <div class="platform__logos">
+        <div class="platform__logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381C8.64 5.801 15.54 6.061 20.1 8.64c.54.3.72 1.02.42 1.56-.3.42-1.02.6-1.44.48z"/></svg>
+          Spotify
+        </div>
+        <div class="platform__logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Apple Podcasts
+        </div>
+        <div class="platform__logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </div>
+      </div>
+      <div class="platform__stats">
+        <div class="platform__stat">
+          <div class="platform__stat-number">120K+</div>
+          <div class="platform__stat-label">Listeners</div>
+        </div>
+        <div class="platform__stat">
+          <div class="platform__stat-number">85</div>
+          <div class="platform__stat-label">Episodes</div>
+        </div>
+        <div class="platform__stat">
+          <div class="platform__stat-number">4.9</div>
+          <div class="platform__stat-label">Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT / PHILOSOPHY ==================== -->
+  <section class="about" id="about">
+    <div class="container reveal">
+      <p class="about__label">Our philosophy</p>
+      <h2 class="about__title">You don't need to be fixed.<br>You need to be heard.</h2>
+      <p class="about__text">
+        Inner Bloom was created for people who are tired of being told to hustle harder,
+        optimize everything, and push through pain. We believe that real growth happens
+        when you slow down, listen to yourself, and allow healing to unfold at its own pace.
+      </p>
+      <p class="about__text">
+        Every episode is a quiet invitation to reconnect with your emotional truth —
+        to practice self-compassion not as a luxury, but as a foundation for living well.
+        No pressure. No performance. Just presence.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== HOW INNER BLOOM HELPS ==================== -->
+  <section class="benefits" id="benefits">
+    <div class="container">
+      <div class="benefits__header reveal">
+        <p class="benefits__label">How we help</p>
+        <h2 class="benefits__title">Small shifts that<br>change everything.</h2>
+      </div>
+      <div class="benefits__grid">
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon">🌿</div>
+          <h3 class="benefit-card__title">Healthier Routines</h3>
+          <p class="benefit-card__text">
+            Build gentle daily habits that nourish your body and mind —
+            without the guilt of rigid productivity systems.
+          </p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon">🧘</div>
+          <h3 class="benefit-card__title">Mindfulness</h3>
+          <p class="benefit-card__text">
+            Learn to be present with your emotions instead of running from them.
+            Simple practices for everyday awareness and calm.
+          </p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon">🕊️</div>
+          <h3 class="benefit-card__title">Burnout Recovery</h3>
+          <p class="benefit-card__text">
+            Understand the signs of emotional exhaustion and discover how to
+            restore your energy with compassion, not force.
+          </p>
+        </div>
+        <div class="benefit-card reveal">
+          <div class="benefit-card__icon">🌸</div>
+          <h3 class="benefit-card__title">Confidence Rebuilding</h3>
+          <p class="benefit-card__text">
+            Reconnect with your sense of self-worth through honest reflection,
+            gentle inner dialogue, and small acts of self-trust.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED EPISODES ==================== -->
+  <section class="episodes" id="episodes">
+    <div class="container">
+      <div class="episodes__header reveal">
+        <p class="episodes__label">Latest episodes</p>
+        <h2 class="episodes__title">Listen, reflect, grow.</h2>
+      </div>
+      <div class="episodes__grid">
+        <article class="episode-card reveal">
+          <div class="episode-card__thumb">
+            <img src="images/episode-1.png" alt="Episode artwork with sage and cream tones" width="400" height="400">
+          </div>
+          <div class="episode-card__body">
+            <div class="episode-card__meta">
+              <span class="episode-card__category">Self-Compassion</span>
+              <span class="episode-card__duration">32 min</span>
+            </div>
+            <h3 class="episode-card__title">The Art of Being Kind to Yourself</h3>
+            <p class="episode-card__desc">
+              Why self-compassion isn't selfish — and how practicing it can
+              quietly transform the way you relate to your own emotions.
+            </p>
+          </div>
+        </article>
+        <article class="episode-card reveal">
+          <div class="episode-card__thumb">
+            <img src="images/episode-2.png" alt="Episode artwork with warm terracotta tones" width="400" height="400">
+          </div>
+          <div class="episode-card__body">
+            <div class="episode-card__meta">
+              <span class="episode-card__category">Burnout</span>
+              <span class="episode-card__duration">28 min</span>
+            </div>
+            <h3 class="episode-card__title">When Rest Feels Like Giving Up</h3>
+            <p class="episode-card__desc">
+              Exploring the guilt around slowing down, and learning that
+              rest is not the opposite of progress — it's part of it.
+            </p>
+          </div>
+        </article>
+        <article class="episode-card reveal">
+          <div class="episode-card__thumb">
+            <img src="images/episode-3.png" alt="Episode artwork with lavender and cream tones" width="400" height="400">
+          </div>
+          <div class="episode-card__body">
+            <div class="episode-card__meta">
+              <span class="episode-card__category">Mindfulness</span>
+              <span class="episode-card__duration">35 min</span>
+            </div>
+            <h3 class="episode-card__title">Sitting With Uncertainty</h3>
+            <p class="episode-card__desc">
+              How to find stillness when everything feels unresolved,
+              and why not knowing can be a form of wisdom.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials__header reveal">
+        <p class="testimonials__label">Listener stories</p>
+        <h2 class="testimonials__title">Words from our community.</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal">
+          <p class="testimonial-card__quote">
+            "Inner Bloom helped me understand that healing isn't a destination —
+            it's a quiet, ongoing conversation with yourself. Every episode
+            feels like a deep breath."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">M</div>
+            <div>
+              <div class="testimonial-card__name">Maya R.</div>
+              <div class="testimonial-card__role">Yoga Instructor</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <p class="testimonial-card__quote">
+            "I used to feel guilty for resting. This podcast gave me permission
+            to slow down without feeling like I was falling behind. It changed
+            how I see myself."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">J</div>
+            <div>
+              <div class="testimonial-card__name">James T.</div>
+              <div class="testimonial-card__role">Software Engineer</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <p class="testimonial-card__quote">
+            "There's something about the way each episode is paced — unhurried,
+            gentle, honest. It reminds me that growth doesn't have to be loud
+            to be real."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">S</div>
+            <div>
+              <div class="testimonial-card__name">Sofia L.</div>
+              <div class="testimonial-card__role">Therapist</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BLOG / JOURNAL ==================== -->
+  <section class="journal" id="journal">
+    <div class="container">
+      <div class="journal__header reveal">
+        <p class="journal__label">The journal</p>
+        <h2 class="journal__title">Thoughts worth sitting with.</h2>
+      </div>
+      <div class="journal__grid">
+        <article class="journal-card reveal" data-article="article-1" role="button" tabindex="0">
+          <div class="journal-card__meta">
+            <span class="journal-card__category">Self-Growth</span>
+            <span class="journal-card__time">5 min read</span>
+          </div>
+          <h3 class="journal-card__title">Why Gentle Progress Outlasts Hustle Culture</h3>
+          <p class="journal-card__excerpt">
+            The wellness industry often repackages urgency as motivation.
+            But what if the most sustainable growth happens when you stop
+            trying to keep up?
+          </p>
+        </article>
+        <article class="journal-card reveal" data-article="article-2" role="button" tabindex="0">
+          <div class="journal-card__meta">
+            <span class="journal-card__category">Emotional Health</span>
+            <span class="journal-card__time">4 min read</span>
+          </div>
+          <h3 class="journal-card__title">The Quiet Power of Doing Nothing</h3>
+          <p class="journal-card__excerpt">
+            Rest isn't the absence of productivity. It's the foundation of clarity.
+            Learning to sit still without guilt is one of the bravest things you can do.
+          </p>
+        </article>
+        <article class="journal-card reveal" data-article="article-3" role="button" tabindex="0">
+          <div class="journal-card__meta">
+            <span class="journal-card__category">Mindfulness</span>
+            <span class="journal-card__time">6 min read</span>
+          </div>
+          <h3 class="journal-card__title">How to Listen to What Your Body Is Telling You</h3>
+          <p class="journal-card__excerpt">
+            Your body carries emotional memory. This guide explores simple somatic
+            practices for reconnecting with physical signals of stress, joy, and calm.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BLOG MODAL ==================== -->
+  <div class="modal-overlay" id="blog-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modal-close" aria-label="Close article">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal__content" id="modal-content">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog article data (hidden, used by JS) -->
+  <template id="article-1">
+    <span class="modal__category">Self-Growth</span>
+    <span class="modal__time">5 min read</span>
+    <h2 class="modal__title">Why Gentle Progress Outlasts Hustle Culture</h2>
+    <div class="modal__body">
+      <p>The wellness industry has a paradox at its core. It promises peace, but often delivers it wrapped in urgency — morning routines you must follow, habits you must build, goals you must crush. Somewhere along the way, self-improvement became another form of pressure.</p>
+      <p>But what if the most sustainable growth happens when you stop trying to keep up?</p>
+      <h3>The myth of constant optimization</h3>
+      <p>We've been taught that progress must be visible, measurable, and fast. Social media amplifies this belief — every day brings a new system, a new framework, a new way to be "better." The underlying message is clear: you are not enough as you are.</p>
+      <p>This is exhausting. And more importantly, it doesn't work for most people. Studies in behavioral psychology consistently show that intrinsic motivation — the kind that comes from genuine curiosity and self-compassion — produces far more lasting change than external pressure.</p>
+      <h3>The case for gentleness</h3>
+      <p>Gentle progress doesn't mean doing nothing. It means honoring your own pace. It means allowing a bad day without calling it a failure. It means building one small habit at a time instead of overhauling your entire life on a Monday morning.</p>
+      <p>Think of it like tending a garden. You don't yell at seeds to grow faster. You water them, give them light, and trust the process. Growth happens beneath the surface long before anything blooms.</p>
+      <h3>What this looks like in practice</h3>
+      <p>Instead of a rigid 5 AM routine, try waking up at a time that lets you feel rested. Instead of tracking every metric, notice how you feel after a walk. Instead of reading five books a month, sit with one idea that genuinely moves you.</p>
+      <p>Progress doesn't need to be loud to be real. Sometimes the quietest shifts — choosing rest over guilt, patience over perfection — are the ones that change everything.</p>
+    </div>
+  </template>
+
+  <template id="article-2">
+    <span class="modal__category">Emotional Health</span>
+    <span class="modal__time">4 min read</span>
+    <h2 class="modal__title">The Quiet Power of Doing Nothing</h2>
+    <div class="modal__body">
+      <p>There is a particular kind of guilt that arrives when you sit still. It whispers that you should be doing something — answering emails, making plans, being productive. In a culture that equates busyness with value, doing nothing feels almost rebellious.</p>
+      <p>But rest isn't the absence of productivity. It's the foundation of clarity.</p>
+      <h3>Why stillness feels uncomfortable</h3>
+      <p>Most of us have been conditioned to associate rest with laziness. We fill every pause with scrolling, planning, or worrying. Silence makes us uneasy because it creates space — and in that space, unprocessed emotions often surface.</p>
+      <p>This is exactly why stillness is so powerful. It's not comfortable because it's doing something important: it's letting your nervous system recalibrate.</p>
+      <h3>The neuroscience of rest</h3>
+      <p>When you allow yourself to be idle, your brain activates what neuroscientists call the Default Mode Network — a state associated with creativity, self-reflection, and emotional processing. This is when breakthroughs happen. This is when your mind connects dots that busyness keeps separated.</p>
+      <p>In other words, doing nothing is doing something. It's giving your brain the space it needs to make sense of your life.</p>
+      <h3>A practice, not a luxury</h3>
+      <p>You don't need a weekend retreat to practice stillness. Start with five minutes of sitting without your phone. Watch the clouds. Listen to the sounds around you. Notice what your body feels like when it isn't performing.</p>
+      <p>The bravest thing you can do in a world that never stops moving is to sit still — and trust that you are still enough.</p>
+    </div>
+  </template>
+
+  <template id="article-3">
+    <span class="modal__category">Mindfulness</span>
+    <span class="modal__time">6 min read</span>
+    <h2 class="modal__title">How to Listen to What Your Body Is Telling You</h2>
+    <div class="modal__body">
+      <p>Your body is always communicating. A tightness in your chest before a difficult conversation. A heaviness in your shoulders after a long week. A warmth in your stomach when you feel safe. These aren't random sensations — they're information.</p>
+      <p>Most of us have learned to ignore these signals. We push through fatigue, numb discomfort, and override instinct. But reconnecting with your body's language is one of the most transformative things you can do for your emotional health.</p>
+      <h3>What is somatic awareness?</h3>
+      <p>Somatic awareness is the practice of noticing physical sensations as a way to understand your emotional state. It's rooted in the understanding that the body and mind are not separate — they are in constant dialogue.</p>
+      <p>When you feel anxious, your body often knows before your mind does. Your breath shortens, your jaw tightens, your hands clench. Learning to notice these patterns gives you an early warning system — and a path toward regulation.</p>
+      <h3>Simple practices to begin</h3>
+      <p><strong>Body scan:</strong> Lie down or sit comfortably. Starting from your toes, slowly bring attention to each part of your body. Don't try to change anything. Just notice. Where do you feel tension? Where do you feel ease?</p>
+      <p><strong>Breath awareness:</strong> Place one hand on your chest and one on your belly. Breathe naturally and notice which hand moves more. Belly breathing activates your parasympathetic nervous system — the part responsible for calm.</p>
+      <p><strong>Emotion mapping:</strong> When you feel a strong emotion, pause and ask: where do I feel this in my body? Anger might live in your fists. Sadness in your throat. Joy in your chest. There's no right answer — only your answer.</p>
+      <h3>Trust the messenger</h3>
+      <p>Your body has been carrying your story long before you had words for it. Learning to listen — without judgment, without rushing to fix — is an act of profound self-respect. It's not about becoming perfectly attuned overnight. It's about slowly, gently, turning toward yourself instead of away.</p>
+    </div>
+  </template>
+
+  <!-- ==================== NEWSLETTER CTA ==================== -->
+  <section class="newsletter" id="newsletter">
+    <div class="container reveal">
+      <p class="newsletter__label">Stay connected</p>
+      <h2 class="newsletter__title">A weekly letter<br>for your inner world.</h2>
+      <p class="newsletter__text">
+        Reflections, new episodes, and gentle reminders to slow down —
+        delivered to your inbox every Sunday morning.
+      </p>
+      <form class="newsletter__form" id="newsletter-form">
+        <input type="email" class="newsletter__input" placeholder="Your email address" required id="newsletter-email" aria-label="Email address">
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+      <p class="newsletter__success" id="newsletter-success">
+        Thank you for joining. Welcome to the bloom. 🌸
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__brand">
+        <div class="footer__brand-name">Inner Bloom</div>
+        <p class="footer__brand-desc">
+          A podcast for people who want to grow gently,
+          heal slowly, and bloom fully — without the pressure.
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Navigate</h4>
+        <ul class="footer__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#benefits">How We Help</a></li>
+          <li><a href="#episodes">Episodes</a></li>
+          <li><a href="#journal">Journal</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Listen</h4>
+        <ul class="footer__list">
+          <li><a href="#">Spotify</a></li>
+          <li><a href="#">Apple Podcasts</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">RSS Feed</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Connect</h4>
+        <ul class="footer__list">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">Newsletter</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; 2026 Inner Bloom. All rights reserved. Made with warmth and intention.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

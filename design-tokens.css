@@ -1,0 +1,205 @@
+/* ============================================================
+   Inner Bloom — Design Tokens (Single Source of Truth)
+   Generated from color-tokens.json + typography.md
+   ============================================================ */
+
+/* ----- Color Roles: Light Mode ----- */
+:root {
+  /* Primary — soft sage green */
+  --color-primary: hsl(85, 13%, 65%);
+  --color-on-primary: hsl(0, 0%, 100%);
+  --color-primary-container: hsl(83, 18%, 75%);
+  --color-on-primary-container: hsl(87, 14%, 25%);
+
+  /* Secondary — warm earth brown */
+  --color-secondary: hsl(25, 6%, 37%);
+  --color-on-secondary: hsl(0, 0%, 100%);
+  --color-secondary-container: hsl(24, 13%, 78%);
+  --color-on-secondary-container: hsl(27, 8%, 28%);
+
+  /* Tertiary — warm tan */
+  --color-tertiary: hsl(32, 15%, 36%);
+  --color-on-tertiary: hsl(0, 0%, 100%);
+  --color-tertiary-container: hsl(33, 29%, 76%);
+  --color-on-tertiary-container: hsl(35, 19%, 26%);
+
+  /* Error — warm muted red */
+  --color-error: hsl(4, 45%, 48%);
+  --color-on-error: hsl(0, 0%, 100%);
+  --color-error-container: hsl(4, 55%, 82%);
+  --color-on-error-container: hsl(4, 60%, 24%);
+
+  /* Background & Surface */
+  --color-background: hsl(25, 100%, 98%);
+  --color-on-background: hsl(36, 19%, 10%);
+  --color-surface: hsl(25, 100%, 98%);
+  --color-on-surface: hsl(36, 19%, 10%);
+  --color-surface-variant: hsl(31, 34%, 88%);
+  --color-on-surface-variant: hsl(34, 10%, 27%);
+
+  /* Outline */
+  --color-outline: hsl(34, 7%, 46%);
+  --color-outline-variant: hsl(30, 17%, 77%);
+
+  /* Inverse */
+  --color-inverse-surface: hsl(35, 13%, 18%);
+  --color-inverse-on-surface: hsl(30, 63%, 94%);
+  --color-inverse-primary: hsl(83, 18%, 75%);
+
+  /* Surface containers */
+  --color-surface-dim: hsl(30, 26%, 85%);
+  --color-surface-bright: hsl(25, 100%, 98%);
+  --color-surface-container-lowest: hsl(0, 0%, 100%);
+  --color-surface-container-low: hsl(30, 77%, 95%);
+  --color-surface-container: hsl(29, 57%, 93%);
+  --color-surface-container-high: hsl(29, 43%, 90%);
+  --color-surface-container-highest: hsl(30, 100%, 97%);
+
+  /* Key colors (direct from color.key) */
+  --color-key-background: hsl(38, 33%, 95%);
+  --color-key-surface: hsl(35, 37%, 90%);
+  --color-key-card: hsl(40, 43%, 97%);
+  --color-key-border: hsl(37, 26%, 86%);
+
+
+  /* ----- Typography Tokens ----- */
+
+  /* Font families */
+  --font-heading: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* H1 — Hero Heading */
+  --h1-size: clamp(2.5rem, 5vw + 1rem, 6rem);
+  --h1-line-height: 1.0;
+  --h1-letter-spacing: -0.03em;
+  --h1-weight: 400;
+
+  /* H2 — Section Heading */
+  --h2-size: clamp(2rem, 3.5vw + 0.5rem, 4rem);
+  --h2-line-height: 1.1;
+  --h2-letter-spacing: -0.015em;
+  --h2-weight: 400;
+
+  /* H3 — Card Titles */
+  --h3-size: clamp(1.25rem, 1.5vw + 0.5rem, 1.75rem);
+  --h3-line-height: 1.25;
+  --h3-letter-spacing: 0;
+  --h3-weight: 600;
+
+  /* Large body */
+  --text-lg-size: 1.125rem;
+  --text-lg-line-height: 1.7;
+  --text-lg-weight: 400;
+
+  /* Body */
+  --text-base-size: 1rem;
+  --text-base-line-height: 1.6;
+  --text-base-weight: 400;
+
+  /* Small text */
+  --text-sm-size: 0.875rem;
+  --text-sm-line-height: 1.5;
+  --text-sm-weight: 500;
+
+  /* Button text */
+  --text-btn-size: 0.9375rem;
+  --text-btn-weight: 500;
+  --text-btn-letter-spacing: 0;
+
+  /* Text max widths */
+  --text-max-width-lg: 680px;
+  --text-max-width-card: 360px;
+
+
+  /* ----- Spacing Scale ----- */
+  --space-xs: 0.5rem;    /* 8px  */
+  --space-sm: 1rem;      /* 16px */
+  --space-md: 1.5rem;    /* 24px */
+  --space-lg: 2rem;      /* 32px */
+  --space-xl: 3rem;      /* 48px */
+  --space-2xl: 4rem;     /* 64px */
+  --space-3xl: 6rem;     /* 96px */
+  --space-4xl: 8rem;     /* 128px */
+  --space-section: clamp(5rem, 10vw, 9rem);
+
+
+  /* ----- Border Radius ----- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+
+  /* ----- Shadows ----- */
+  --shadow-sm: 0 1px 3px hsla(30, 10%, 20%, 0.04);
+  --shadow-md: 0 4px 16px hsla(30, 10%, 20%, 0.06);
+  --shadow-lg: 0 8px 32px hsla(30, 10%, 20%, 0.08);
+  --shadow-card: 0 2px 12px hsla(30, 10%, 20%, 0.05);
+
+
+  /* ----- Transitions ----- */
+  --transition-fast: 150ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 500ms ease;
+  --transition-gentle: 600ms cubic-bezier(0.25, 0.1, 0.25, 1);
+
+
+  /* ----- Layout ----- */
+  --container-max: 1200px;
+  --container-narrow: 800px;
+  --container-padding: clamp(1.25rem, 4vw, 3rem);
+}
+
+
+/* ----- Color Roles: Dark Mode ----- */
+[data-theme="dark"] {
+  --color-primary: hsl(85, 13%, 65%);
+  --color-on-primary: hsl(88, 20%, 17%);
+  --color-primary-container: hsl(87, 14%, 25%);
+  --color-on-primary-container: hsl(82, 33%, 85%);
+
+  --color-secondary: hsl(24, 13%, 78%);
+  --color-on-secondary: hsl(24, 10%, 19%);
+  --color-secondary-container: hsl(27, 8%, 28%);
+  --color-on-secondary-container: hsl(25, 30%, 89%);
+
+  --color-tertiary: hsl(33, 29%, 76%);
+  --color-on-tertiary: hsl(35, 27%, 18%);
+  --color-tertiary-container: hsl(35, 19%, 26%);
+  --color-on-tertiary-container: hsl(32, 57%, 87%);
+
+  --color-error: hsl(4, 55%, 82%);
+  --color-on-error: hsl(4, 60%, 24%);
+  --color-error-container: hsl(4, 45%, 28%);
+  --color-on-error-container: hsl(4, 55%, 86%);
+
+  /* neutral.6 interpolated between 0 (0%) and 10 (10%) at 6/10 */
+  --color-background: hsl(36, 15%, 6%);
+  --color-on-background: hsl(30, 33%, 88%);
+  --color-surface: hsl(36, 15%, 6%);
+  --color-on-surface: hsl(30, 33%, 88%);
+  --color-surface-variant: hsl(34, 10%, 27%);
+  --color-on-surface-variant: hsl(30, 17%, 77%);
+
+  --color-outline: hsl(30, 8%, 56%);
+  --color-outline-variant: hsl(34, 10%, 27%);
+
+  --color-inverse-surface: hsl(30, 33%, 88%);
+  --color-inverse-on-surface: hsl(35, 13%, 18%);
+  --color-inverse-primary: hsl(85, 11%, 34%);
+
+  /* Interpolated dark neutral tones */
+  --color-surface-dim: hsl(36, 15%, 6%);
+  --color-surface-bright: hsl(35, 11%, 24%);
+  --color-surface-container-lowest: hsl(36, 17%, 4%);
+  --color-surface-container-low: hsl(36, 19%, 10%);
+  --color-surface-container: hsl(36, 16%, 12%);
+  --color-surface-container-high: hsl(35, 14%, 17%);
+  --color-surface-container-highest: hsl(35, 13%, 22%);
+
+  --color-key-background: hsl(36, 15%, 6%);
+  --color-key-surface: hsl(35, 14%, 12%);
+  --color-key-card: hsl(36, 13%, 14%);
+  --color-key-border: hsl(35, 10%, 22%);
+}
